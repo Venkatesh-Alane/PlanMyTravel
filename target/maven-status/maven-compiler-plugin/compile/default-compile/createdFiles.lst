@@ -1,0 +1,14 @@
+com\trainrouting\repository\TrainRepository.class
+com\trainrouting\service\DataLoaderService.class
+com\trainrouting\dto\RouteSearchResponse$Journey.class
+com\trainrouting\entity\Station.class
+com\trainrouting\entity\TrainRoute.class
+com\trainrouting\WhereIsMyTrainApplication.class
+com\trainrouting\entity\Train.class
+com\trainrouting\dto\RouteSearchRequest.class
+com\trainrouting\repository\TrainRouteRepository.class
+com\trainrouting\controller\TrainController.class
+com\trainrouting\dto\RouteSearchResponse$TrainSegment.class
+com\trainrouting\repository\StationRepository.class
+com\trainrouting\service\TrainRoutingService.class
+com\trainrouting\dto\RouteSearchResponse.class
